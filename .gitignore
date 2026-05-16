@@ -1,0 +1,36 @@
+# --- Deep Learning Artifacts & Weights ---
+out/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# --- Local Datasets & Raw Files ---
+data/raw/
+data/processed/
+*.parquet
+*.csv
+*.jsonl
+
+# --- Python Environment & Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual Environments ---
+env/
+venv/
+.env
+.venv
+env.bak/
+venv.bak/
+ENV/
+
+# --- IDEs & System Files ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
